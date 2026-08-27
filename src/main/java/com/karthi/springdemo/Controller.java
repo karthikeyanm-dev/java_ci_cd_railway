@@ -9,4 +9,9 @@ public class Controller {
     public String greet() {
         return "Hello World!";
     }
+
+    @GetMapping("/name")
+    public String name() {
+        return "Hello World! By kk";
+    }
 }
