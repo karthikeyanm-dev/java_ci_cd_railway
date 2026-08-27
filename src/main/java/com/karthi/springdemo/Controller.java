@@ -14,4 +14,9 @@ public class Controller {
     public String name() {
         return "Hello World! By kk";
     }
+
+    @GetMapping("/test")
+    public String test() {
+        return "This is a test!";
+    }
 }
